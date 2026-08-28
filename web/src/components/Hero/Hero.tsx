@@ -76,15 +76,15 @@ export const Hero: React.FC = () => {
         </div>
 
         {/* Transforming Interface elements that appear on scroll */}
-        <div ref={interfaceRef} className="absolute top-[80%] w-full max-w-5xl opacity-0 pointer-events-none">
-          <div className="glass-panel rounded-2xl p-6 border border-white/10 flex flex-col gap-4">
+        <div ref={interfaceRef} className="absolute top-[85%] md:top-[80%] w-full max-w-5xl opacity-0 pointer-events-none px-4 md:px-0">
+          <div className="glass-panel rounded-2xl p-4 md:p-6 border border-white/10 flex flex-col gap-4 overflow-hidden">
             <div className="flex items-center gap-2 border-b border-white/10 pb-4">
               <div className="w-3 h-3 rounded-full bg-red-500/80"></div>
               <div className="w-3 h-3 rounded-full bg-yellow-500/80"></div>
               <div className="w-3 h-3 rounded-full bg-green-500/80"></div>
               <span className="text-xs font-mono text-foreground/50 ml-4">system_monitor.tsx</span>
             </div>
-            <div className="font-mono text-sm text-foreground/70">
+            <div className="font-mono text-xs md:text-sm text-foreground/70 overflow-x-auto whitespace-pre pb-2">
               <span className="text-purple-400">const</span> <span className="text-blue-400">system</span> = <span className="text-purple-400">await</span> lunaris.<span className="text-yellow-200">initialize</span>()<br/><br/>
               system.<span className="text-yellow-200">execute</span>({'{'}<br/>
               &nbsp;&nbsp;mode: <span className="text-green-300">"hyper_scale"</span>,<br/>

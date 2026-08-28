@@ -55,7 +55,7 @@ const ProjectDetailView = ({ project, onBack }: { project: typeof baseCompanies[
   };
 
   return (
-    <div ref={containerRef} className="fixed inset-0 z-[200] bg-[#050505] overflow-y-auto overflow-x-hidden text-white pb-32">
+    <div ref={containerRef} className="fixed inset-0 z-[200] bg-[#050505] overflow-hidden text-white">
       {/* Deep Space Infinity Background (Optimized ZERO-LAG Radial Gradient) */}
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[120vw] h-[800px] max-w-[1200px] bg-[radial-gradient(circle,rgba(59,130,246,0.12)_0%,transparent_60%)] mix-blend-screen pointer-events-none"></div>
       
@@ -155,14 +155,19 @@ export const Partners: React.FC = () => {
     })),
   []);
 
-  // Body scroll lock
+  // Body scroll lock and Lenis scroll lock
   useEffect(() => {
     if (selectedPartner || isTransitioning) {
       document.body.style.overflow = 'hidden';
+      if ((window as any).lenis) (window as any).lenis.stop();
     } else {
       document.body.style.overflow = '';
+      if ((window as any).lenis) (window as any).lenis.start();
     }
-    return () => { document.body.style.overflow = ''; };
+    return () => { 
+      document.body.style.overflow = ''; 
+      if ((window as any).lenis) (window as any).lenis.start();
+    };
   }, [selectedPartner, isTransitioning]);
 
   const handleStarClick = (company: typeof baseCompanies[0], x: number, y: number) => {

@@ -87,7 +87,7 @@ export const Features: React.FC = () => {
       <div className="absolute inset-0 bg-noise opacity-[0.03] pointer-events-none"></div>
 
       {renderText(text1Ref, "01", "Tudo se move em sincronia.", "A rede orbital garante que todos os componentes fiquem sincronizados em tempo real. Sem atrasos, sem atritos, apenas fluxo cinético puro.", 
-        <div className="relative w-[600px] h-[600px]">
+        <div className="relative w-[300px] h-[300px] sm:w-[400px] sm:h-[400px] md:w-[600px] md:h-[600px]">
           <div className="absolute inset-0 border border-white/20 rounded-full border-dashed animate-spin-slow"></div>
           <div className="absolute inset-10 border border-white/10 rounded-full animate-spin-slow" style={{ animationDirection: 'reverse', animationDuration: '20s' }}></div>
           <div className="absolute inset-20 border border-blue-500/20 rounded-full border-dashed animate-spin-slow" style={{ animationDuration: '40s' }}></div>
@@ -95,7 +95,7 @@ export const Features: React.FC = () => {
       )}
       
       {renderText(text2Ref, "02", "Camadas de proteção absoluta.", "Segurança não é um adendo, é a fundação. Seus dados orbitam em campos criptografados de última geração.",
-        <div className="relative w-[500px] h-[500px] flex items-center justify-center">
+        <div className="relative w-[250px] h-[250px] sm:w-[350px] sm:h-[350px] md:w-[500px] md:h-[500px] flex items-center justify-center">
           <svg viewBox="0 0 100 100" className="w-full h-full opacity-50 animate-pulse" style={{ animationDuration: '4s' }}>
             <polygon points="50,5 95,25 95,75 50,95 5,75 5,25" fill="none" stroke="rgba(255,255,255,0.2)" strokeWidth="0.5" />
             <polygon points="50,15 85,32 85,68 50,85 15,68 15,32" fill="none" stroke="rgba(255,255,255,0.4)" strokeWidth="0.5" />
@@ -105,7 +105,7 @@ export const Features: React.FC = () => {
       )}
       
       {renderText(text3Ref, "03", "Escala além dos limites.", "Nossa infraestrutura expande automaticamente conforme sua necessidade. Do primeiro usuário ao milésimo, a performance continua estelar.",
-        <div className="relative w-[800px] h-[800px] flex items-center justify-center perspective-1000">
+        <div className="relative w-[350px] h-[350px] sm:w-[500px] sm:h-[500px] md:w-[800px] md:h-[800px] flex items-center justify-center perspective-1000">
           <div className="w-[1200px] h-[1200px] opacity-40" style={{ transform: 'rotateX(60deg) translateY(-200px)', backgroundImage: 'linear-gradient(rgba(255, 255, 255, 0.1) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, 0.1) 1px, transparent 1px)', backgroundSize: '40px 40px' }}></div>
           {/* Radial mask for the grid */}
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,transparent_0%,#0D0E11_70%)]"></div>

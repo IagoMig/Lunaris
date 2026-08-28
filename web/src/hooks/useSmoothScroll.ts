@@ -18,6 +18,9 @@ export function useSmoothScroll() {
     });
 
     lenis.on('scroll', ScrollTrigger.update);
+    
+    // Attach to window so we can pause it from components (e.g., when modals open)
+    (window as any).lenis = lenis;
 
     const tick = (time: number) => {
       lenis.raf(time * 1000);
@@ -28,6 +31,7 @@ export function useSmoothScroll() {
     return () => {
       lenis.destroy();
       gsap.ticker.remove(tick);
+      delete (window as any).lenis;
     };
   }, []);
 }
